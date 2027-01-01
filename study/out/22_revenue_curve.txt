@@ -1,0 +1,20 @@
+extra revenue per 1,000 clients, regression-adjusted (± 95%)
+everyone: 15250 ± 3425
+rule A: sends 46.0%, 9,478 ± 2,552
+rule B: sends 63.7%, 12,283 ± 3,064
+model minus rule A at the same share: +2,368 ± 2,150 | model keeps 11,847
+model minus rule B at the same share: +1,011 ± 1,476 | model keeps 13,293
+  what  share  revenue      pm
+rule A   0.46  9478.37 2551.79
+rule B   0.64 12282.75 3064.05
+ model   0.00     0.00    0.00
+ model   0.10  4480.55 2205.51
+ model   0.20  6867.20 2604.33
+ model   0.30  8722.94 2837.78
+ model   0.40 10970.16 3006.81
+ model   0.50 12251.31 3131.89
+ model   0.60 13011.52 3230.60
+ model   0.70 13828.70 3307.15
+ model   0.80 14271.97 3363.21
+ model   0.90 14987.83 3400.46
+ model   1.00 15249.59 3424.71

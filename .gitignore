@@ -1,0 +1,22 @@
+# Raw data, and every file with one row per customer. `python run.py all` makes them again.
+/data/raw/
+/splits/x5_split.csv
+/eda/x5_purchase_summary.csv
+/study/out/11_lenta_propensity.npz
+/study/out/16_x5_features.csv.gz
+/study/out/19_criteo_scores.npz
+
+# Made by a run
+/build/
+/study/out/15_two_sms_cases.png
+
+# Working material that stays on the author's computer
+/notebooks/
+/docs/superpowers/
+.claude/
+.DS_Store
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/

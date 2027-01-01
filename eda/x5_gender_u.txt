@@ -1,0 +1,44 @@
+== 1. Pre-campaign behaviour by gender (all clients; medians unless noted)
+gender                           F         M         U
+n                         73696.00  33511.00  92832.00
+share                         0.37      0.17      0.46
+tx_median                    16.00     16.00     14.00
+spend_median               6336.97   6370.24   5834.00
+basket_median               381.93    401.49    401.08
+days_since_last_median        4.00      4.00      4.00
+stores_mean                   2.92      3.16      2.84
+tenure_months_median         17.17     15.07     15.56
+share_<=2_tx                  0.04      0.05      0.05
+redeemed_points_before_%     83.15     76.71     78.54
+age_junk_%                    0.04      0.67      0.68
+
+== 2. Is U about when the card was issued? Share of U by issue year
+first_issue_date
+2017    0.448
+2018    0.484
+2019    0.507
+
+== 3. Baseline purchase rate (control group only) and uplift, by gender
+gender  control_rate  uplift_per1k  ci_per1k
+     F         0.620        40.254     6.923
+     M         0.607        29.298    10.382
+     U         0.588        28.969     6.292
+
+== 4. Same comparison holding activity fixed: control rate and uplift by gender within transaction-count quintile
+treatment_flg control_rate               treated_rate               uplift_per1k                
+gender                   F      M      U            F      M      U            F       M       U
+tx_q                                                                                            
+q1 fewest            0.307  0.324  0.299        0.363  0.363  0.338       56.170  39.051  39.131
+q2                   0.488  0.495  0.480        0.547  0.518  0.524       59.076  23.321  43.560
+q3                   0.630  0.624  0.625        0.669  0.657  0.650       38.693  33.267  24.952
+q4                   0.762  0.739  0.764        0.792  0.777  0.776       29.973  38.118  11.696
+q5 most              0.894  0.870  0.888        0.910  0.884  0.898       15.924  13.606   9.963
+
+gender mix within each quintile:
+gender         F      M      U
+tx_q                          
+q1 fewest  0.338  0.165  0.497
+q2         0.352  0.163  0.485
+q3         0.367  0.166  0.467
+q4         0.383  0.168  0.449
+q5 most    0.406  0.176  0.418

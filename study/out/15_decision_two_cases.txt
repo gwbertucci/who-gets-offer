@@ -1,0 +1,19 @@
+== 1. Revenue one SMS brings, and the margin above which sending it pays (X5's reported margin: 24.1%)
+  everyone                                   100% of clients | rubles per SMS  14.6 ±  4.3 | one part (2 rubles): margin above  14% (11% to 20%) | two parts (4 rubles): margin above  27% (21% to 39%)
+  rule A keeps: away more than 4 days         46% of clients | rubles per SMS  22.6 ±  6.4 | one part (2 rubles): margin above   9% (7% to 12%) | two parts (4 rubles): margin above  18% (14% to 25%)
+  rule A drops: bought in the last 4 days     54% of clients | rubles per SMS   7.9 ±  6.0 | one part (2 rubles): margin above  25% (14% to 104%) | two parts (4 rubles): margin above  51% (29% to 209%)
+  rule B keeps: all but recent and frequent   64% of clients | rubles per SMS  20.3 ±  5.6 | one part (2 rubles): margin above  10% (8% to 14%) | two parts (4 rubles): margin above  20% (15% to 27%)
+  rule B drops: recent and frequent           36% of clients | rubles per SMS   4.2 ±  6.8 | one part (2 rubles): margin above  48% (18% to never) | two parts (4 rubles): margin above  96% (36% to never)
+
+== 2. Profit per 1,000 clients at a 24.1% margin, rubles (a rule's profit = everyone's profit + its gain)
+  one part, volume rate (1.5)    everyone  +2,018 | rule A  +1,803, gain   -215 (  -990 to   +561) | rule B  +2,197, gain   +179 (  -419 to   +777)
+  one part, list rate (2.0)      everyone  +1,518 | rule A  +1,573, gain    +55 (  -720 to   +831) | rule B  +1,879, gain   +361 (  -237 to   +959)
+  two parts, volume rate (3.0)   everyone    +518 | rule A  +1,114, gain   +595 (  -180 to +1,371) | rule B  +1,242, gain   +724 (  +126 to +1,322)
+  two parts, list rate (4.0)     everyone    -482 | rule A    +654, gain +1,136 (  +360 to +1,911) | rule B    +605, gain +1,087 (  +489 to +1,685)
+
+== 3. Best option on point estimates, by margin (rows) and message (columns); the lead over the next option is in rubles per 1,000 clients
+  margin 15.0% | one part (2 rubles): rule B (+689; next rule A, 56 behind) | two parts (4 rubles): send to nobody (+0; next rule A, 288 behind)
+  margin 20.0% | one part (2 rubles): rule B (+1,343; next rule A, 193 behind) | two parts (4 rubles): rule A (+230; next rule B, 161 behind)
+  margin 24.1% | one part (2 rubles): rule B (+1,879; next rule A, 306 behind) | two parts (4 rubles): rule A (+654; next rule B, 48 behind)
+  margin 30.0% | one part (2 rubles): rule B (+2,651; next everyone, 271 behind) | two parts (4 rubles): rule B (+1,377; next rule A, 113 behind)
+  margin 35.0% | one part (2 rubles): rule B (+3,305; next everyone, 196 behind) | two parts (4 rubles): rule B (+2,031; next rule A, 250 behind)

@@ -1,0 +1,4 @@
+Hillstrom, either email    11 columns | beyond a gap of 2: 0 | largest gap 0.009 standard deviations | AUC 0.5012 (chance alone gives 0.5 ± 0.0047)
+X5                         25 columns | beyond a gap of 2: 0 | largest gap 0.009 standard deviations | AUC 0.5014 (chance alone gives 0.5 ± 0.0025)
+Lenta: chance alone gives an AUC of 0.5 ± 0.0016
+Criteo, 1.5 million rows: chance alone gives an AUC of 0.5 ± 0.0013

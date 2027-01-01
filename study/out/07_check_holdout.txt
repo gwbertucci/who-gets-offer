@@ -1,0 +1,30 @@
+== 1a. Held-out half, group means table (SMS minus control)
+Rule A
+         buyers per 1,000  rubles per SMS
+A                                        
+dropped              27.6             7.9
+kept                 40.8            22.6
+  gap kept minus dropped: {'buyers per 1,000': 13.1, 'rubles per SMS': 14.7}
+Rule B
+         buyers per 1,000  rubles per SMS
+B                                        
+dropped              21.9             4.2
+kept                 38.9            20.3
+  gap kept minus dropped: {'buyers per 1,000': 17.0, 'rubles per SMS': 16.1}
+
+== 1b. Bootstrap intervals for the gap, 2,000 resamples within each group and arm
+Rule A, rubles per SMS       : gap 95% interval   5.8 to  23.7 | share of resamples with gap <= 0: 0.000
+Rule A, buyers per 1,000 SMS : gap 95% interval   1.4 to  25.2 | share of resamples with gap <= 0: 0.018
+Rule B, rubles per SMS       : gap 95% interval   7.4 to  24.7 | share of resamples with gap <= 0: 0.000
+Rule B, buyers per 1,000 SMS : gap 95% interval   6.4 to  27.5 | share of resamples with gap <= 0: 0.001
+
+== 2. Send to everyone: raw difference versus recency-reweighted difference
+train    share bought in last 4 days: SMS arm 0.5358, control 0.5418 (difference -0.60 pp)
+         buyers/1,000  raw  31.4 ±  6.0 | reweighted by day since last purchase  32.8 ±  5.7
+         rubles/SMS    raw  16.6 ±  4.5 | reweighted by day since last purchase  17.2 ±  4.4
+holdout  share bought in last 4 days: SMS arm 0.5425, control 0.5378 (difference +0.47 pp)
+         buyers/1,000  raw  35.1 ±  6.0 | reweighted by day since last purchase  33.4 ±  5.7
+         rubles/SMS    raw  15.2 ±  4.4 | reweighted by day since last purchase  14.6 ±  4.3
+both     share bought in last 4 days: SMS arm 0.5392, control 0.5398 (difference -0.06 pp)
+         buyers/1,000  raw  33.2 ±  4.3 | reweighted by day since last purchase  33.0 ±  4.0
+         rubles/SMS    raw  15.9 ±  3.2 | reweighted by day since last purchase  15.9 ±  3.1

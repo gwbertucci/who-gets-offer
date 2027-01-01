@@ -1,0 +1,12 @@
+training half: 100,019 clients (49,990 sent the SMS, 50,029 not)
+bought: 63.60% with SMS, 60.46% without
+extra buyers per 1,000 SMS: 31.4  (95% interval 25.4 to 37.4)
+average past receipt: 497 rubles
+extra revenue per SMS: 16.6 rubles  (95% interval 12.1 to 21.1)
+
+profit per SMS before the cost of sending it = the most an SMS can cost and still pay, on average
+  margin 15%: 2.5 rubles  (1.8 to 3.2)
+  margin 25%: 4.2 rubles  (3.0 to 5.3)
+  margin 35%: 5.8 rubles  (4.2 to 7.4)
+
+per 1,000 clients, sending to all: 1,000 SMS, 31 extra buyers, 16,613 rubles of extra revenue

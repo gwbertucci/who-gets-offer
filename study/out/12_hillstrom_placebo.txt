@@ -1,0 +1,51 @@
+Hillstrom, mode placebo: 64,000 customers | outcomes: ['new customers per 1,000', "past men's buyers per 1,000"]
+
+######## either email against no email
+  everyone                           64,000 customers (100%) | control rate of the first outcome 50.2% | new customers per 1,000     0.4 ±   8.2 | past men's buyers per 1,000    -3.3 ±   8.2
+== Rule A: email only customers whose last purchase was more than 6 months ago.
+  kept (emailed)                     27,415 customers ( 43%) | control rate of the first outcome 47.4% | new customers per 1,000     6.8 ±  12.6 | past men's buyers per 1,000    -3.1 ±  12.5
+  dropped (not emailed)              36,585 customers ( 57%) | control rate of the first outcome 52.3% | new customers per 1,000    -4.3 ±  10.9 | past men's buyers per 1,000    -3.3 ±  10.8
+     gap kept minus dropped, new customers per 1,000         11.1 ±  16.6  -> SAME DIRECTION, NOT SETTLED
+     gap kept minus dropped, past men's buyers per 1,000      0.2 ±  16.5  -> SAME DIRECTION, NOT SETTLED
+== Rule B: email everyone except customers who bought in the last 6 months and spent more than 158.11 dollars in the past year.
+  kept (emailed)                     43,314 customers ( 68%) | control rate of the first outcome 48.2% | new customers per 1,000     1.5 ±  10.0 | past men's buyers per 1,000    -1.3 ±  10.0
+  dropped (not emailed)              20,686 customers ( 32%) | control rate of the first outcome 54.4% | new customers per 1,000    -2.5 ±  14.4 | past men's buyers per 1,000    -8.5 ±  14.1
+     gap kept minus dropped, new customers per 1,000          4.0 ±  17.5  -> SAME DIRECTION, NOT SETTLED
+     gap kept minus dropped, past men's buyers per 1,000      7.2 ±  17.3  -> SAME DIRECTION, NOT SETTLED
+== The four cells of recency by past spend
+  not recent, low spend              16,102 customers ( 25%) | control rate of the first outcome 49.5% | new customers per 1,000    13.9 ±  16.4 | past men's buyers per 1,000   -11.5 ±  16.4
+  not recent, high spend             11,313 customers ( 18%) | control rate of the first outcome 44.3% | new customers per 1,000    -3.2 ±  19.4 | past men's buyers per 1,000     8.8 ±  19.3
+  recent, low spend                  15,899 customers ( 25%) | control rate of the first outcome 49.6% | new customers per 1,000    -7.4 ±  16.4 | past men's buyers per 1,000     1.4 ±  16.4
+  recent, high spend                 20,686 customers ( 32%) | control rate of the first outcome 54.4% | new customers per 1,000    -2.5 ±  14.4 | past men's buyers per 1,000    -8.5 ±  14.1
+== By month since last purchase
+  last purchase 1 month ago           8,952 customers ( 14%) | control rate of the first outcome 55.5% | new customers per 1,000    -1.8 ±  21.9 | past men's buyers per 1,000    12.0 ±  21.8
+  last purchase 2 to 3 months ago    13,441 customers ( 21%) | control rate of the first outcome 52.7% | new customers per 1,000    -1.2 ±  17.9 | past men's buyers per 1,000   -11.6 ±  17.8
+  last purchase 4 to 6 months ago    14,192 customers ( 22%) | control rate of the first outcome 49.9% | new customers per 1,000    -9.1 ±  17.4 | past men's buyers per 1,000    -5.3 ±  17.3
+  last purchase 7 to 9 months ago    14,014 customers ( 22%) | control rate of the first outcome 47.8% | new customers per 1,000     3.1 ±  17.5 | past men's buyers per 1,000    -7.0 ±  17.5
+  last purchase 10 to 12 months ago  13,401 customers ( 21%) | control rate of the first outcome 46.9% | new customers per 1,000    10.9 ±  18.0 | past men's buyers per 1,000     1.2 ±  18.0
+
+######## men's email against no email
+  everyone                           64,000 customers (100%) | control rate of the first outcome 50.2% | new customers per 1,000    -0.4 ±   9.5 | past men's buyers per 1,000    -2.3 ±   9.4
+== Rule A: email only customers whose last purchase was more than 6 months ago.
+  kept (emailed)                     27,415 customers ( 43%) | control rate of the first outcome 47.4% | new customers per 1,000     9.2 ±  14.5 | past men's buyers per 1,000    -4.2 ±  14.5
+  dropped (not emailed)              36,585 customers ( 57%) | control rate of the first outcome 52.3% | new customers per 1,000    -7.5 ±  12.6 | past men's buyers per 1,000    -0.7 ±  12.5
+     gap kept minus dropped, new customers per 1,000         16.6 ±  19.2  -> SAME DIRECTION, NOT SETTLED
+     gap kept minus dropped, past men's buyers per 1,000     -3.6 ±  19.1  -> FAILS
+== Rule B: email everyone except customers who bought in the last 6 months and spent more than 158.11 dollars in the past year.
+  kept (emailed)                     43,314 customers ( 68%) | control rate of the first outcome 48.2% | new customers per 1,000     4.0 ±  11.5 | past men's buyers per 1,000    -1.1 ±  11.5
+  dropped (not emailed)              20,686 customers ( 32%) | control rate of the first outcome 54.4% | new customers per 1,000    -9.8 ±  16.7 | past men's buyers per 1,000    -4.9 ±  16.3
+     gap kept minus dropped, new customers per 1,000         13.8 ±  20.3  -> SAME DIRECTION, NOT SETTLED
+     gap kept minus dropped, past men's buyers per 1,000      3.9 ±  20.0  -> SAME DIRECTION, NOT SETTLED
+
+######## women's email against no email
+  everyone                           64,000 customers (100%) | control rate of the first outcome 50.2% | new customers per 1,000     1.3 ±   9.5 | past men's buyers per 1,000    -4.3 ±   9.4
+== Rule A: email only customers whose last purchase was more than 6 months ago.
+  kept (emailed)                     27,415 customers ( 43%) | control rate of the first outcome 47.4% | new customers per 1,000     4.5 ±  14.5 | past men's buyers per 1,000    -2.1 ±  14.5
+  dropped (not emailed)              36,585 customers ( 57%) | control rate of the first outcome 52.3% | new customers per 1,000    -1.1 ±  12.5 | past men's buyers per 1,000    -5.9 ±  12.4
+     gap kept minus dropped, new customers per 1,000          5.6 ±  19.2  -> SAME DIRECTION, NOT SETTLED
+     gap kept minus dropped, past men's buyers per 1,000      3.9 ±  19.1  -> SAME DIRECTION, NOT SETTLED
+== Rule B: email everyone except customers who bought in the last 6 months and spent more than 158.11 dollars in the past year.
+  kept (emailed)                     43,314 customers ( 68%) | control rate of the first outcome 48.2% | new customers per 1,000    -1.0 ±  11.5 | past men's buyers per 1,000    -1.5 ±  11.5
+  dropped (not emailed)              20,686 customers ( 32%) | control rate of the first outcome 54.4% | new customers per 1,000     4.6 ±  16.6 | past men's buyers per 1,000   -11.9 ±  16.3
+     gap kept minus dropped, new customers per 1,000         -5.6 ±  20.2  -> FAILS
+     gap kept minus dropped, past men's buyers per 1,000     10.5 ±  19.9  -> SAME DIRECTION, NOT SETTLED

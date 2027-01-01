@@ -1,0 +1,19 @@
+seed 20261207 | sha256 5913a589f1daa9e958bdad57ab4ec3877a86c56e92c57fb204f09165766fda4d
+
+clients by half and arm (0 = control, 1 = SMS)
+treatment_flg       0      1     All
+part                                
+holdout         50029  49991  100020
+train           50029  49990  100019
+All            100058  99981  200039
+
+balance between halves, pre-campaign columns only (z beyond about 2 would be a flag)
+part              holdout     train      z
+n_tx               20.100    20.142  0.535
+spend            8593.773  8601.296  0.189
+basket            494.689   496.878  1.307
+days_since_last     5.836     5.822 -0.546
+stores              2.920     2.921  0.113
+age_ok             46.466    46.376 -1.265
+female              0.369     0.368 -0.592
+gender_unknown      0.463     0.465  0.970

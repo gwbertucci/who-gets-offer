@@ -1,0 +1,66 @@
+== 1. Arms
+{'test': 515892, 'control': 171137} | share test 0.7509 | sample ratio test against 75/25: p = 0.084
+
+== 2. Recency: was there a purchase in the last 15 days?
+share positive: {'food_share_15d': np.float64(0.468), 'promo_share_15d': np.float64(0.463), 'mean_discount_depth_15d': np.float64(0.463)} | any of the three: 0.478 | food_share_1m > 0: 0.613 | 3-month receipt counts present: 0.863
+consistency: active in 1m given active in 15d: 0.9871 | 3m counts present given active in 15d: 1.0 | active in 15d given 3m counts missing: 0.0
+k_var_cheque_15d by 15-day activity (share of all clients):
+col_0     active 15d  not active 15d
+row_0                               
+missing        0.197           0.002
+positive       0.281           0.000
+zero           0.000           0.520
+k_var_days_between_visits_15d by 15-day activity (share of all clients):
+col_0     active 15d  not active 15d
+row_0                               
+missing        0.112           0.000
+positive       0.123           0.000
+zero           0.243           0.522
+k_var_days_between_visits_1m by 15-day activity (share of all clients):
+col_0     active 15d  not active 15d
+row_0                               
+missing        0.105           0.028
+positive       0.242           0.011
+zero           0.131           0.483
+k_var_days_between_visits_3m by 15-day activity (share of all clients):
+col_0     active 15d  not active 15d
+row_0                               
+missing        0.046           0.086
+positive       0.394           0.159
+zero           0.038           0.277
+
+== 3. Frequency: receipts per client (counts are per product group, so the largest group count is a floor on receipts)
+            count  mean   std  min   25%   50%   75%    90%      max
+max_3m   687029.0   2.5   3.8  0.0   1.0   1.0   3.0    6.0    910.0
+sum_3m   687029.0   7.1  12.1  0.0   1.0   3.0   9.0   19.0   4626.0
+max_6m   687029.0   6.6   9.8  0.0   2.0   4.0   8.0   15.0   2863.0
+sum_6m   687029.0  34.3  53.1  0.0   7.0  17.0  42.0   86.0  19238.0
+max_12m  687029.0  10.9  14.3  0.0   3.0   6.0  14.0   26.0   2666.0
+sum_12m  687029.0  61.4  88.2  0.0  12.0  32.0  77.0  154.0  26486.0
+Spearman correlations:
+         max_3m  sum_3m  max_6m  sum_6m  max_12m  sum_12m
+max_3m     1.00    0.95    0.78    0.80     0.69     0.69
+sum_3m     0.95    1.00    0.77    0.83     0.68     0.71
+max_6m     0.78    0.77    1.00    0.94     0.87     0.83
+sum_6m     0.80    0.83    0.94    1.00     0.86     0.89
+max_12m    0.69    0.68    0.87    0.86     1.00     0.96
+sum_12m    0.69    0.71    0.83    0.89     0.96     1.00
+share above the median: {'max_3m': np.float64(0.489), 'sum_3m': np.float64(0.493), 'max_6m': np.float64(0.43), 'sum_6m': np.float64(0.495), 'max_12m': np.float64(0.483), 'sum_12m': np.float64(0.493)}
+
+== 4. Shares of the four cells, for each frequency stand-in cut at its median (X5 training half: away & few 33%, away & many 13%, recent & few 18%, recent & many 36%)
+frequency stand-in  median  not recent & few  not recent & many  recent & few  recent & many
+            max_3m     1.0             0.382              0.140         0.129          0.349
+            sum_3m     3.0             0.376              0.146         0.131          0.347
+            max_6m     4.0             0.406              0.116         0.164          0.314
+            sum_6m    17.0             0.368              0.154         0.137          0.341
+           max_12m     6.0             0.364              0.158         0.153          0.325
+           sum_12m    32.0             0.355              0.167         0.152          0.326
+visits in the last 15 days uneven enough to give a positive k_var_days_between_visits_15d (three or more visits): 0.123
+
+== 5. Balance of the stand-ins between arms (share or mean in test, in control)
+group                 control     test       z
+active 15d             0.4717   0.4802  6.0672
+max_6m                 6.5982   6.6420  1.4323
+sum_6m                33.9076  34.4616  3.1925
+max_12m               10.7577  10.9315  4.1645
+months_from_register  42.9368  43.3692  4.1133

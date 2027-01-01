@@ -1,0 +1,13 @@
+receipts so far 351925
+receipts so far 706447
+receipts so far 1062850
+receipts so far 1415218
+receipts so far 1769534
+receipts so far 2116508
+receipts so far 2470746
+receipts so far 2821313
+receipts so far 3167712
+receipts so far 3519571
+receipts so far 3870145
+receipts so far 4024948
+DONE 200,039 clients, 21 features | receipts match the earlier summary for 100.00% of clients, spend for 100.00%

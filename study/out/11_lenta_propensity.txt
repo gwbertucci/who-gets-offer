@@ -1,0 +1,25 @@
+687,029 clients | columns: history 146, recent (15 days and 1 month) 45, response 2
+
+== 1. Can the arm be predicted? Out-of-fold AUC (0.5 = no better than chance)
+  history        AUC 0.5125 | predicted share test: 1st percentile 0.714, median 0.752, 99th 0.783
+  all_pre        AUC 0.5118 | predicted share test: 1st percentile 0.713, median 0.752, 99th 0.784
+  with_response  AUC 0.5605 | predicted share test: 1st percentile 0.248, median 0.767, 99th 0.811
+
+weights on control (history model): median 3.02, 99th percentile 3.60, max 5.55
+
+== 2. Balance before and after reweighting control on history
+  history columns (146), which the weights were built on: before |z| > 2 in 80%, median |z| 3.52 | after |z| > 2 in 1%, median |z| 0.62
+  recent columns (45), not used for the weights (the placebo): before |z| > 2 in 80%, median |z| 3.98 | after |z| > 2 in 2%, median |z| 0.74
+  response columns: before z {'response_sms': 68.1, 'response_viber': 24.6} | after {'response_sms': 65.9, 'response_viber': 23.5}
+
+placebo detail: recent-activity columns
+                                   test  control     gap       z  control reweighted  gap after  z after
+active_15d                       0.4802   0.4717  0.0085  6.0672              0.4784     0.0018   1.2714
+active_1m                        0.6155   0.6073  0.0083  6.0664              0.6140     0.0015   1.1185
+food_share_15d                   0.3506   0.3444  0.0062  5.4045              0.3494     0.0012   1.0571
+promo_share_15d                  0.2846   0.2781  0.0065  6.7272              0.2830     0.0017   1.7117
+mean_discount_depth_15d          0.2959   0.2893  0.0065  6.5775              0.2941     0.0017   1.7400
+food_share_1m                    0.4549   0.4492  0.0057  4.9897              0.4543     0.0006   0.5118
+crazy_purchases_cheque_count_1m  0.2548   0.2437  0.0111  5.8392              0.2557    -0.0009  -0.4403
+k_var_days_between_visits_15d    0.0848   0.0821  0.0027  3.9813              0.0846     0.0002   0.3530
+k_var_days_between_visits_1m     0.1958   0.1911  0.0047  4.5551              0.1959    -0.0001  -0.1142

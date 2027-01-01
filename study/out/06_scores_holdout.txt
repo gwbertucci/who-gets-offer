@@ -1,0 +1,37 @@
+lock verified: rules, criteria and this script are unchanged since the lock
+
+X5, holdout half: 100,020 clients, 49,991 SMS / 50,029 control
+
+== Send to everyone
+  everyone                         100,020 clients (100%) | buys anyway  60% | extra buyers per 1,000 SMS  35.1 ±  6.0 | rubles per SMS  15.2 ±  4.4
+
+== Rule A: send to clients whose last purchase was more than 4 days ago.
+  kept (SMS sent)                   45,995 clients ( 46%) | buys anyway  44% | extra buyers per 1,000 SMS  40.8 ±  9.1 | rubles per SMS  22.6 ±  6.4
+  dropped (no SMS)                  54,025 clients ( 54%) | buys anyway  74% | extra buyers per 1,000 SMS  27.6 ±  7.3 | rubles per SMS   7.9 ±  6.0
+  gap kept minus dropped: rubles per SMS  14.7 ±  8.7  -> HOLDS
+                          buyers per 1,000 SMS  13.1 ± 11.6  -> HOLDS
+  break-even SMS cost for the dropped group (dropping pays only if an SMS costs more):
+    margin 15%:  1.2 rubles (range  0.3 to  2.1)
+    margin 25%:  2.0 rubles (range  0.5 to  3.5)
+    margin 35%:  2.8 rubles (range  0.7 to  4.8)
+  profit against sending to everyone, rubles per 1,000 clients in the base (positive = the rule earns more):
+    margin 15%:  SMS at 1:     -98 (  -581 to   +385)   SMS at 2:    +442 (   -40 to   +925)   SMS at 3:    +982 (  +500 to  +1465)
+    margin 25%:  SMS at 1:    -523 ( -1328 to   +281)   SMS at 2:     +17 (  -788 to   +822)   SMS at 3:    +557 (  -247 to  +1362)
+    margin 35%:  SMS at 1:    -948 ( -2075 to   +178)   SMS at 2:    -408 ( -1535 to   +718)   SMS at 3:    +132 (  -995 to  +1258)
+
+== Rule B: send to everyone except clients who bought in the last 4 days and have more than 15 receipts.
+  kept (SMS sent)                   63,702 clients ( 64%) | buys anyway  47% | extra buyers per 1,000 SMS  38.9 ±  7.8 | rubles per SMS  20.3 ±  5.6
+  dropped (no SMS)                  36,318 clients ( 36%) | buys anyway  84% | extra buyers per 1,000 SMS  21.9 ±  7.3 | rubles per SMS   4.2 ±  6.8
+  gap kept minus dropped: rubles per SMS  16.1 ±  8.9  -> HOLDS
+                          buyers per 1,000 SMS  17.0 ± 10.7  -> HOLDS
+  break-even SMS cost for the dropped group (dropping pays only if an SMS costs more):
+    margin 15%:  0.6 rubles (range -0.4 to  1.7)
+    margin 25%:  1.0 rubles (range -0.7 to  2.8)
+    margin 35%:  1.5 rubles (range -0.9 to  3.9)
+  profit against sending to everyone, rubles per 1,000 clients in the base (positive = the rule earns more):
+    margin 15%:  SMS at 1:    +136 (  -236 to   +508)   SMS at 2:    +499 (  +127 to   +871)   SMS at 3:    +862 (  +490 to  +1234)
+    margin 25%:  SMS at 1:     -16 (  -636 to   +604)   SMS at 2:    +347 (  -273 to   +967)   SMS at 3:    +710 (   +90 to  +1330)
+    margin 35%:  SMS at 1:    -168 ( -1036 to   +701)   SMS at 2:    +196 (  -673 to  +1064)   SMS at 3:    +559 (  -310 to  +1427)
+
+== Where A and B disagree: bought in the last 4 days, 15 receipts or fewer (A drops them, B sends)
+  recent but infrequent             17,707 clients ( 18%) | buys anyway  54% | extra buyers per 1,000 SMS  33.9 ± 14.6 | rubles per SMS  14.3 ± 11.5

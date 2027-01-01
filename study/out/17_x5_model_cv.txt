@@ -1,0 +1,16 @@
+training half: 100,019 clients, 25 features
+repeat 1 done
+repeat 2 done
+repeat 3 done
+repeat 4 done
+
+extra revenue lost by dropping the lowest-scored clients, rubles per 1,000 clients in the base (lower is better)
+                                            lost, average  saved against dropping at random  lost at 36% dropped      se  sd across repeats
+model                                                                                                                                      
+trees on the uplift                                2376.0                            3439.0               2473.0   861.0              658.0
+logistic, six features                             2666.0                            3148.0               2644.0  1096.0              555.0
+two purchase models                                3689.0                            2125.0               3677.0  1210.0              956.0
+response only (least likely to buy anyway)         3731.0                            2083.0               3521.0  1239.0               21.0
+trees on the uplift in rubles                      4526.0                            1288.0               4490.0  1157.0              809.0
+rule A (chosen on this same half, so flattered): drops 54%, loses 6,672 (se 1,685); dropping at random would lose 8,950
+rule B (chosen on this same half, so flattered): drops 36%, loses 2,827 (se 1,284); dropping at random would lose 6,005

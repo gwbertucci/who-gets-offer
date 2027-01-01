@@ -1,0 +1,78 @@
+training half: 100,019 clients
+
+== Lower half against upper half of each variable (for gender: first group against second)
+                variable  split at  share low  buyers/1k low  buyers/1k high   gap  gap +/-  rub/SMS low  rub/SMS high  rub gap  rub gap +/-
+           past receipts      15.0       0.51           45.0            18.0  28.0     11.0         23.4           9.8     13.6          8.9
+     past spend (rubles)    6100.0       0.50           43.0            19.0  24.0     12.0         13.3          19.6     -6.3          8.5
+average receipt (rubles)     394.0       0.50           38.0            25.0  13.0     12.0          8.3          24.4    -16.0          8.5
+days since last purchase       4.0       0.54           23.0            45.0 -22.0     12.0         12.4          23.0    -10.6          8.9
+          stores visited       2.0       0.51           36.0            27.0   9.0     12.0         17.1          16.4      0.7          9.0
+                     age      45.0       0.50           22.0            40.0 -18.0     12.0         10.8          22.9    -12.1          9.0
+       card age (months)      16.1       0.50           41.0            22.0  19.0     12.0         17.4          16.1      1.2          9.0
+   gender: women vs rest       NaN       0.37           37.0            28.0   9.0     12.0         17.9          15.9      2.0          9.3
+gender: unknown vs known       NaN       0.47           30.0            33.0  -3.0     12.0         17.3          15.9      1.4          9.1
+
+== By fifths of past receipts
+past receipts  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+ (0.999, 7.0]   0.23             0.31        593.0       41.0 12.0     17.4      9.7
+  (7.0, 12.0]   0.19             0.48        532.0       54.0 14.0     28.5     10.9
+ (12.0, 19.0]   0.20             0.63        518.0       31.0 13.0     19.4     11.1
+ (19.0, 30.0]   0.19             0.76        468.0       22.0 12.0     11.3     10.3
+(30.0, 307.0]   0.20             0.89        361.0       11.0  8.0      8.4      7.3
+
+== By fifths of past spend (rubles)
+           past spend (rubles)  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+(1.0390000000000001, 2626.012]    0.2             0.35        349.0       56.0 13.0     11.7      5.5
+          (2626.012, 4813.004]    0.2             0.51        424.0       33.0 14.0     12.1      6.9
+           (4813.004, 7674.21]    0.2             0.62        453.0       39.0 13.0     19.2      7.7
+          (7674.21, 12773.746]    0.2             0.72        506.0       18.0 12.0     15.0      8.3
+        (12773.746, 504490.38]    0.2             0.82        752.0        7.0 11.0     17.7     14.3
+
+== By fifths of average receipt (rubles)
+     average receipt (rubles)  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+(1.0390000000000001, 236.252]    0.2             0.66        172.0       45.0 13.0      6.7      2.5
+           (236.252, 337.933]    0.2             0.65        287.0       40.0 13.0     11.5      3.8
+           (337.933, 462.706]    0.2             0.60        396.0       29.0 13.0     12.2      5.4
+           (462.706, 681.949]    0.2             0.58        558.0       17.0 14.0     10.5      7.7
+            (681.949, 7694.0]    0.2             0.54       1071.0       26.0 14.0     36.1     17.3
+
+== By fifths of days since last purchase
+days since last purchase  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+           (-0.001, 1.0]   0.29             0.80        440.0       21.0  9.0     12.1      7.6
+              (1.0, 3.0]   0.19             0.69        514.0       28.0 13.0     14.3     11.6
+              (3.0, 6.0]   0.15             0.60        517.0       31.0 15.0     19.5     11.9
+             (6.0, 10.0]   0.19             0.46        525.0       38.0 14.0     23.1     10.4
+            (10.0, 22.0]   0.19             0.37        523.0       51.0 14.0     18.9      9.8
+
+== By fifths of stores visited
+stores visited  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+  (0.999, 2.0]   0.51             0.55        518.0       36.0  9.0     17.1      6.5
+    (2.0, 3.0]   0.20             0.62        489.0       33.0 14.0     18.7     10.0
+    (3.0, 4.0]   0.12             0.66        479.0       19.0 17.0     15.3     12.6
+   (4.0, 95.0]   0.17             0.72        455.0       25.0 13.0     14.2     10.0
+
+== By fifths of age
+           age  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+(13.999, 31.0]   0.20             0.59        469.0       11.0 14.0      3.0      9.1
+  (31.0, 40.0]   0.20             0.59        555.0       31.0 13.0     18.0     11.1
+  (40.0, 51.0]   0.21             0.59        540.0       34.0 13.0     21.3     10.8
+  (51.0, 62.0]   0.21             0.61        495.0       38.0 13.0     23.8      9.8
+ (62.0, 100.0]   0.18             0.65        417.0       45.0 14.0     17.9      9.3
+
+== By fifths of card age (months)
+card age (months)  share  buy rate no SMS  avg receipt  buyers/1k  +/-  rub/SMS  rub +/-
+  (0.0977, 6.645]    0.2             0.58        471.0       47.0 14.0     21.1      9.3
+  (6.645, 14.211]    0.2             0.56        454.0       43.0 14.0     17.7      9.0
+ (14.211, 18.191]    0.2             0.58        479.0       23.0 14.0      8.9      9.5
+ (18.191, 20.362]    0.2             0.63        489.0       26.0 13.0     14.1      9.6
+ (20.362, 23.257]    0.2             0.66        592.0       17.0 13.0     19.2     12.2
+
+correlations between the candidates (Spearman)
+                          n_tx  spend  basket  days_since  stores   age  card_age_m
+past receipts             1.00   0.75   -0.24       -0.51    0.36  0.05        0.17
+past spend (rubles)       0.75   1.00    0.40       -0.40    0.30 -0.01        0.25
+average receipt (rubles) -0.24   0.40    1.00        0.11   -0.05 -0.09        0.12
+days since last purchase -0.51  -0.40    0.11        1.00   -0.16 -0.04       -0.05
+stores visited            0.36   0.30   -0.05       -0.16    1.00 -0.10        0.17
+age                       0.05  -0.01   -0.09       -0.04   -0.10  1.00        0.03
+card age (months)         0.17   0.25    0.12       -0.05    0.17  0.03        1.00

@@ -1,0 +1,42 @@
+64,000 customers | arms: {'Womens E-Mail': 21387, 'Mens E-Mail': 21307, 'No E-Mail': 21306}
+
+== 1. Each email against no email, per 1,000 emails
+  men's email                  | visits   76.6 ±   6.6 | buyers    6.8 ±   1.8 | dollars    770 ±   285
+  women's email                | visits   45.2 ±   6.3 | buyers    3.1 ±   1.6 | dollars    424 ±   255
+
+== 2. Head to head: men's email minus women's email, per 1,000 emails (the two email arms compared directly)
+  men's minus women's          | visits   31.4 ±   7.1 | buyers    3.7 ±   2.0 | dollars    345 ±   313
+  share of 4,000 resamples in which the men's email is ahead: visits 100.0%, buyers 100.0%, dollars 98.5%
+  share in which each option is the best of the three on dollars: men's 98.5%, women's 1.6%, no email 0.0%
+
+== 3. Money: margin earned per email before its cost, in cents. This is the most worth spending on one email.
+  men's email                margin 20%:  15.4 (  9.7 to  21.1) | margin 35%:  26.9 ( 17.0 to  36.9) | margin 50%:  38.5 ( 24.3 to  52.7)
+  women's email              margin 20%:   8.5 (  3.4 to  13.6) | margin 35%:  14.9 (  5.9 to  23.8) | margin 50%:  21.2 (  8.4 to  34.0)
+  men's instead of women's   margin 20%:   6.9 (  0.7 to  13.2) | margin 35%:  12.1 (  1.1 to  23.0) | margin 50%:  17.3 (  1.6 to  32.9)
+
+== 4. What the lead is made of: value per extra buyer, and how it compares with an ordinary buyer's spend
+  men's email      113 dollars per extra buyer (95% interval 83 to 144) | as a multiple of an ordinary buyer's 114 dollars: 0.99 (0.73 to 1.26)
+  women's email    136 dollars per extra buyer (95% interval 76 to 205) | as a multiple of an ordinary buyer's 114 dollars: 1.19 (0.67 to 1.80)
+  either email     120 dollars per extra buyer (95% interval 90 to 153) | as a multiple of an ordinary buyer's 114 dollars: 1.05 (0.79 to 1.34)
+
+== 5. Does the men's email lead for every kind of past buyer? Description only: conversions by these groups were already seen in November.
+ bought men's only (28,818 customers, 45%); control visit rate 10.0%
+  men's email                  | visits   69.2 ±   9.6 | buyers    6.0 ±   2.6 | dollars    683 ±   436
+  women's email                | visits   11.1 ±   8.7 | buyers    0.6 ±   2.1 | dollars    278 ±   402
+  men's minus women's          | visits   58.1 ±   9.8 | buyers    5.4 ±   2.6 | dollars    404 ±   476
+ bought women's only (28,734 customers, 45%); control visit rate 9.6%
+  men's email                  | visits   70.6 ±   9.5 | buyers    5.7 ±   2.5 | dollars    616 ±   346
+  women's email                | visits   74.0 ±   9.5 | buyers    5.1 ±   2.5 | dollars    632 ±   337
+  men's minus women's          | visits   -3.4 ±  10.6 | buyers    0.6 ±   2.9 | dollars    -16 ±   409
+ bought both (6,448 customers, 10%); control visit rate 18.1%
+  men's email                  | visits  134.4 ±  25.4 | buyers   15.0 ±   7.6 | dollars   1825 ±  1335
+  women's email                | visits   71.1 ±  24.6 | buyers    5.3 ±   6.5 | dollars    162 ±   975
+  men's minus women's          | visits   63.3 ±  26.9 | buyers    9.7 ±   8.2 | dollars   1663 ±  1331
+
+== 6. Valuing X5 the second way: if an extra buyer is worth this multiple of an ordinary basket
+  multiple measured on Hillstrom, either email: 1.05 (0.79 to 1.34). X5 assumed 1.00.
+  X5 held-out, rule all everyone           rubles per SMS as assumed  15.2 | at the Hillstrom multiple  16.0 (from  12.0 to  20.3)
+  X5 held-out, rule A   kept (SMS sent)    rubles per SMS as assumed  22.6 | at the Hillstrom multiple  23.8 (from  17.8 to  30.2)
+  X5 held-out, rule A   dropped (no SMS)   rubles per SMS as assumed   7.9 | at the Hillstrom multiple   8.3 (from   6.2 to  10.5)
+  X5 held-out, rule B   kept (SMS sent)    rubles per SMS as assumed  20.3 | at the Hillstrom multiple  21.4 (from  16.0 to  27.1)
+  X5 held-out, rule B   dropped (no SMS)   rubles per SMS as assumed   4.2 | at the Hillstrom multiple   4.4 (from   3.3 to   5.6)

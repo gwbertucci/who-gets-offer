@@ -1,0 +1,101 @@
+(64000, 12)
+recency              int64
+history_segment     object
+history            float64
+mens                 int64
+womens               int64
+zip_code            object
+newbie               int64
+channel             object
+segment             object
+visit                int64
+conversion           int64
+spend              float64
+
+== Arms
+segment
+Womens E-Mail    21387
+Mens E-Mail      21307
+No E-Mail        21306
+
+== Balance (means by arm)
+segment  Mens E-Mail  No E-Mail  Womens E-Mail
+recency        5.774      5.750          5.768
+history      242.836    240.883        242.537
+mens           0.551      0.553          0.549
+womens         0.551      0.548          0.550
+newbie         0.502      0.502          0.503
+segment    Mens E-Mail  No E-Mail  Womens E-Mail
+zip_code                                        
+Rural            0.152      0.147          0.149
+Surburban        0.446      0.452          0.451
+Urban            0.402      0.401          0.400
+segment       Mens E-Mail  No E-Mail  Womens E-Mail
+channel                                            
+Multichannel        0.121      0.122          0.121
+Phone               0.434      0.438          0.442
+Web                 0.445      0.440          0.437
+segment           Mens E-Mail  No E-Mail  Womens E-Mail
+history_segment                                        
+1) $0 - $100            0.363      0.357          0.357
+2) $100 - $200          0.220      0.227          0.221
+3) $200 - $350          0.192      0.190          0.194
+4) $350 - $500          0.098      0.100          0.102
+5) $500 - $750          0.075      0.078          0.078
+6) $750 - $1,000        0.030      0.029          0.028
+7) $1,000 +             0.022      0.020          0.020
+
+== Outcomes by arm
+                   n   visit  conversion  spend_per_customer  spend_per_converter
+segment                                                                          
+Mens E-Mail    21307  0.1828      0.0125              1.4226             113.5269
+No E-Mail      21306  0.1062      0.0057              0.6528             114.0027
+Womens E-Mail  21387  0.1514      0.0088              1.0772             121.8948
+
+== Effects vs No E-Mail (diff, 95% CI)
+Mens E-Mail    visit      +0.0766 [+0.0700, +0.0832]  per 1,000: +76.6
+Mens E-Mail    conversion +0.0068 [+0.0050, +0.0086]  per 1,000: +6.8
+Mens E-Mail    spend      +0.7698 [+0.4851, +1.0545]  per 1,000: +769.8
+Womens E-Mail  visit      +0.0452 [+0.0389, +0.0516]  per 1,000: +45.2
+Womens E-Mail  conversion +0.0031 [+0.0015, +0.0047]  per 1,000: +3.1
+Womens E-Mail  spend      +0.4244 [+0.1690, +0.6799]  per 1,000: +424.4
+
+== Spend distribution among converters
+count    578.0
+mean     116.4
+std      107.9
+min       30.0
+50%       80.8
+75%      153.4
+90%      256.5
+95%      362.2
+99%      499.0
+max      499.0
+share of total spend from top 5% of converters: 0.192
+
+== Conversion uplift by segment (treated arm minus control, per 1,000 customers)
+ mens     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+    0 28734              5.1          5.7            5.1
+    1 35266              6.2          7.7            1.5
+ womens     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+      0 28818              5.5          6.0            0.6
+      1 35182              5.9          7.4            5.1
+ newbie     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+      0 31856              7.7          6.2            0.9
+      1 32144              3.7          7.4            5.3
+     channel     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+Multichannel  7762              6.9         10.2            7.1
+       Phone 28021              5.4          5.5            1.7
+         Web 28217              5.8          7.2            3.4
+ zip_code     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+    Rural  9563              8.3          5.3            3.3
+Surburban 28776              5.0          7.4            2.6
+    Urban 25661              5.6          6.6            3.6
+ history_segment     n  ctrl_conv_per1k  mens_uplift  womens_uplift
+    1) $0 - $100 22970              4.2          5.0            3.8
+  2) $100 - $200 14254              4.1          4.8            3.7
+  3) $200 - $350 12289              6.9          8.5           -0.7
+  4) $350 - $500  6409             11.3          8.7           -2.2
+  5) $500 - $750  4911              5.4          8.3           10.2
+6) $750 - $1,000  1859              4.8         20.0            8.7
+     7) $1,000 +  1308             14.4          9.3           11.3

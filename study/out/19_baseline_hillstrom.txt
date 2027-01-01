@@ -1,0 +1,24 @@
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+fold 5 done
+
+== hillstrom: 64,000 customers, 66.7% contacted
+ group  control rate  effect per 1,000    se  customers
+     1        0.0198              57.9  5.09       6400
+     2        0.0617              51.0  7.11       6400
+     3        0.0656              58.1  7.36       6400
+     4        0.0866              64.4  8.21       6400
+     5        0.1017              51.5  8.56       6400
+     6        0.1270              47.7  9.25       6400
+     7        0.1218              68.7  9.24       6400
+     8        0.1319              70.4  9.57       6400
+     9        0.1522              59.2  9.97       6400
+    10        0.1953              76.9 11.04       6400
+everyone: control rate 10.62%, effect 60.9 ± 5.4 per 1,000
+top half by baseline (14.5% act anyway) 65.3 ± 8.6 | bottom half (6.7%) 56.7 ± 6.5 | top minus bottom +8.7 ± 10.8 [as reported]
+   share of all extra actions that come from the top half: 54%
+one shared shift of the odds: x1.692; misfit chi-square 103.0 on 9 degrees of freedom
+   effect it implies per group: [13.2, 38.4, 40.6, 51.7, 59.1, 70.6, 68.3, 72.6, 80.8, 95.8]
+flat effect: misfit chi-square 9.1 on 9 degrees of freedom

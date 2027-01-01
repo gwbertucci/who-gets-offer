@@ -1,0 +1,24 @@
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+fold 5 done
+
+== x5: 200,039 customers, 50.0% contacted
+ group  control rate  effect per 1,000   se  customers
+     1        0.2150              41.7 6.00      20003
+     2        0.3309              40.1 6.74      20004
+     3        0.4106              48.7 7.00      20004
+     4        0.4841              53.2 7.06      20004
+     5        0.5706              37.0 6.95      20004
+     6        0.6522              24.9 6.67      20004
+     7        0.7352              26.2 6.13      20004
+     8        0.8069              22.7 5.45      20004
+     9        0.8810              17.3 4.43      20004
+    10        0.9517              10.0 2.88      20004
+everyone: control rate 60.33%, effect 33.2 ± 4.3 per 1,000
+top half by baseline (80.6% act anyway) 19.6 ± 4.8 | bottom half (40.2%) 44.0 ± 6.1 | top minus bottom -24.4 ± 7.8 [as reported]
+   share of all extra actions that come from the top half: 31%
+one shared shift of the odds: x1.193; misfit chi-square 12.6 on 9 degrees of freedom
+   effect it implies per group: [31.2, 40.1, 43.2, 44.0, 42.5, 38.8, 32.9, 26.0, 17.3, 7.5]
+flat effect: misfit chi-square 73.7 on 9 degrees of freedom

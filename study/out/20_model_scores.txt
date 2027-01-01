@@ -1,0 +1,37 @@
+lock verified
+
+mode score: trained on 100,019, scored 100,020
+
+sending to everyone brings 15,185 rubles of extra revenue per 1,000 clients
+
+rule A: gives up 4,253 ± 3,219 rubles per 1,000 clients (at random: 8,202)
+  kept (sent)             46% | buys anyway  44% | buyers per 1,000  40.8 ±  9.1 | rubles per SMS  22.6 ±  6.4
+  dropped (not sent)      54% | buys anyway  74% | buyers per 1,000  27.6 ±  7.3 | rubles per SMS   7.9 ±  6.0
+  profit at a 24.1% margin, rubles per 1,000: SMS at 2: +1,715 | SMS at 4: +795
+
+rule B: gives up 1,516 ± 2,481 rubles per 1,000 clients (at random: 5,514)
+  kept (sent)             64% | buys anyway  47% | buyers per 1,000  38.9 ±  7.8 | rubles per SMS  20.3 ±  5.6
+  dropped (not sent)      36% | buys anyway  84% | buyers per 1,000  21.9 ±  7.3 | rubles per SMS   4.2 ±  6.8
+  profit at a 24.1% margin, rubles per 1,000: SMS at 2: +2,021 | SMS at 4: +747
+
+model, 36%: gives up 1,447 ± 1,482 rubles per 1,000 clients (at random: 5,467)
+  kept (sent)             64% | buys anyway  50% | buyers per 1,000  39.6 ±  7.7 | rubles per SMS  21.9 ±  6.5
+  dropped (not sent)      36% | buys anyway  78% | buyers per 1,000  23.5 ±  8.4 | rubles per SMS   4.0 ±  4.1
+  profit at a 24.1% margin, rubles per 1,000: SMS at 2: +2,031 | SMS at 4: +751
+
+model, 54%: gives up 2,670 ± 2,057 rubles per 1,000 clients (at random: 8,200)
+  kept (sent)             46% | buys anyway  46% | buyers per 1,000  45.4 ±  9.1 | rubles per SMS  28.1 ±  8.4
+  dropped (not sent)      54% | buys anyway  72% | buyers per 1,000  23.5 ±  7.5 | rubles per SMS   4.9 ±  3.8
+  profit at a 24.1% margin, rubles per 1,000: SMS at 2: +2,096 | SMS at 4: +1,176
+
+== Deciding comparison
+model, 36% against rule B: +561 ± 2,134 rubles per 1,000 clients -> NO CLEAR DIFFERENCE | they disagree on 22% of clients
+== Second comparison
+model, 54% against rule A: +2,149 ± 2,831 rubles per 1,000 clients -> NO CLEAR DIFFERENCE | they disagree on 32% of clients
+
+== Whom the model drops: medians
+             n_tx  days   spend  basket  n_30   age  card_age
+model drops  28.0   2.0  8348.5   284.4   8.0  41.0      17.6
+model keeps  11.0   7.0  5002.0   482.9   3.0  47.0      15.3
+
+extra revenue per 1,000 clients by share sent, best-scored first: {np.float64(0.0): 0, np.float64(0.1): 3858, np.float64(0.2): 7542, np.float64(0.3): 9705, np.float64(0.4): 12144, np.float64(0.5): 13219, np.float64(0.6): 13912, np.float64(0.7): 14172, np.float64(0.8): 14909, np.float64(0.9): 15302, np.float64(1.0): 15185}

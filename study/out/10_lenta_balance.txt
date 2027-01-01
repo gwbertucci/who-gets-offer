@@ -1,0 +1,65 @@
+== values: 192 columns | |z| > 2: 80% (5% expected) | |z| > 3: 65% (0.3% expected) | median |z| 3.60 (0.67 expected)
+== share missing: 152 columns | |z| > 2: 51% (5% expected) | |z| > 3: 38% (0.3% expected) | median |z| 2.25 (0.67 expected)
+gender mix, test: {'Ж': 0.634, 'М': 0.3519, nan: 0.0126, 'Не определен': 0.0016} | control: {'Ж': 0.6216, 'М': 0.3645, nan: 0.0122, 'Не определен': 0.0017}
+
+== values: mean |z| and share of columns higher in test, by look-back window
+        columns  mean_abs_z  higher_in_test
+window                                     
+15d          19        3.87            1.00
+1m           25        3.47            1.00
+3m           52        3.18            1.00
+6m           56        3.36            0.98
+12m          33        3.44            0.97
+none          7       16.66            0.86
+
+== columns that cannot move after the campaign starts
+                         test  control        z
+age                   43.8168  43.5113   7.2851
+children               0.6253   0.6129   4.9623
+months_from_register  43.3692  42.9368   4.1133
+main_format            0.1005   0.1036  -3.6150
+response_sms           0.8006   0.7261  68.0705
+response_viber         0.2762   0.2509  24.6279
+
+== the 25 largest gaps in values
+                                     test  control        z
+response_sms                       0.8006   0.7261  68.0705
+response_viber                     0.2762   0.2509  24.6279
+crazy_purchases_cheque_count_12m   2.5204   2.4063   8.8338
+crazy_purchases_goods_count_12m    4.2438   4.0377   8.7486
+crazy_purchases_cheque_count_6m    1.0788   1.0293   8.1277
+crazy_purchases_cheque_count_3m    0.5851   0.5569   7.5622
+crazy_purchases_goods_count_6m     1.7949   1.7104   7.5576
+age                               43.8168  43.5113   7.2851
+promo_share_15d                    0.2846   0.2781   6.7272
+mean_discount_depth_15d            0.2959   0.2893   6.5775
+k_var_count_per_cheque_1m_g34      0.2185   0.2102   6.0291
+crazy_purchases_cheque_count_1m    0.2548   0.2437   5.8392
+k_var_count_per_cheque_3m_g34      0.3319   0.3249   5.5241
+food_share_15d                     0.3506   0.3444   5.4045
+k_var_disc_share_1m_g34            0.2625   0.2532   5.3209
+k_var_disc_share_3m_g26            0.1968   0.1898   5.2790
+k_var_count_per_cheque_3m_g32      0.1098   0.1057   5.1331
+k_var_sku_price_3m_g33             0.1262   0.1227   5.0796
+stdev_discount_depth_15d           0.0704   0.0685   5.0661
+k_var_disc_share_6m_g32            0.2594   0.2523   5.0556
+stdev_discount_depth_1m            0.1135   0.1113   4.9960
+food_share_1m                      0.4549   0.4492   4.9897
+k_var_count_per_cheque_6m_g32      0.1614   0.1570   4.9844
+k_var_disc_share_6m_g24            0.5032   0.4957   4.9756
+k_var_disc_share_3m_g34            0.3959   0.3881   4.9674
+
+== the 10 largest gaps in share missing
+                           test  control       z
+k_var_sku_price_3m_g49   0.3713   0.3786 -5.4066
+k_var_disc_share_3m_g49  0.3712   0.3785 -5.4008
+sale_count_3m_g24        0.1357   0.1406 -5.1138
+sale_count_3m_g33        0.1357   0.1406 -5.1138
+sale_count_3m_g57        0.1357   0.1406 -5.1138
+sale_sum_3m_g24          0.1357   0.1406 -5.1138
+sale_sum_3m_g26          0.1357   0.1406 -5.1138
+sale_sum_3m_g32          0.1357   0.1406 -5.1138
+sale_sum_3m_g33          0.1357   0.1406 -5.1138
+cheque_count_3m_g20      0.1357   0.1406 -5.1138
+
+== the 190 columns known before the campaign: 80% beyond |z| = 2 | largest gap 0.025 standard deviations (k_var_count_per_cheque_1m_g34)

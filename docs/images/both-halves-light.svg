@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif'>
+<title>Both rules held on clients they had never seen: those left out bring in less</title>
+<desc>Rule A sends to these: 23.0 on the first half, 22.6 on the second. Rule A leaves these out: 12.4 on the first half, 7.9 on the second. Rule B sends to these: 22.1 on the first half, 20.3 on the second. Rule B leaves these out: 7.8 on the first half, 4.2 on the second.</desc>
+<text x="0.0" y="20.0" font-size="16" font-weight="600" fill="#191919" text-anchor="start">Both rules held on clients they had never seen: those left out bring in less</text>
+<text x="0.0" y="41.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="start">X5: extra sales per text, in roubles, with 95% ranges</text>
+<circle cx="268.0" cy="68.0" r="5" fill="#a3abb5" stroke="#ffffff" stroke-width="2"/>
+<text x="281.0" y="72.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">the half they were chosen on</text>
+<circle cx="498.0" cy="68.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="511.0" y="72.5" font-size="13" font-weight="400" fill="#191919" text-anchor="start">the half they had never seen</text>
+<path d="M262.0 88.0L262.0 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="262.0" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">−5</text>
+<path d="M330.3 88.0L330.3 304.0" stroke="#59636e" stroke-width="1.0" stroke-linecap="round"/>
+<text x="330.3" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">0</text>
+<path d="M398.6 88.0L398.6 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="398.6" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">5</text>
+<path d="M466.9 88.0L466.9 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="466.9" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">10</text>
+<path d="M535.1 88.0L535.1 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="535.1" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">15</text>
+<path d="M603.4 88.0L603.4 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="603.4" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">20</text>
+<path d="M671.7 88.0L671.7 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="671.7" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">25</text>
+<path d="M740.0 88.0L740.0 304.0" stroke="#dfe3e8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="740.0" y="323.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">30</text>
+<text x="0.0" y="114.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Rule A sends to these</text>
+<text x="0.0" y="131.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">last bought more than 4 days ago</text>
+<path d="M556.0 108.0L733.3 108.0" stroke="#a3abb5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="644.6" cy="108.0" r="5" fill="#a3abb5" stroke="#ffffff" stroke-width="2"/>
+<path d="M551.5 124.0L725.9 124.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="638.7" cy="124.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="0.0" y="166.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Rule A leaves these out</text>
+<text x="0.0" y="183.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">bought in the last 4 days</text>
+<path d="M415.7 160.0L583.1 160.0" stroke="#a3abb5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="499.4" cy="160.0" r="5" fill="#a3abb5" stroke="#ffffff" stroke-width="2"/>
+<path d="M356.4 176.0L519.2 176.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="437.8" cy="176.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="0.0" y="218.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Rule B sends to these</text>
+<text x="0.0" y="235.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">everyone else</text>
+<path d="M553.3 212.0L710.9 212.0" stroke="#a3abb5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="632.1" cy="212.0" r="5" fill="#a3abb5" stroke="#ffffff" stroke-width="2"/>
+<path d="M530.3 228.0L684.1 228.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="607.2" cy="228.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="0.0" y="270.0" font-size="14" font-weight="600" fill="#191919" text-anchor="start">Rule B leaves these out</text>
+<text x="0.0" y="287.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">bought in the last 4 days, over 15 receipts</text>
+<path d="M342.0 264.0L532.2 264.0" stroke="#a3abb5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="437.1" cy="264.0" r="5" fill="#a3abb5" stroke="#ffffff" stroke-width="2"/>
+<path d="M294.0 280.0L480.6 280.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="387.3" cy="280.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+</svg>

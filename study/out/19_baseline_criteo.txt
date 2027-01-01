@@ -1,0 +1,26 @@
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+fold 5 done
+
+== criteo: 13,979,592 customers, 85.0% contacted, control reweighted
+ group  control rate  effect per 1,000   se  customers
+     1        0.0004               0.1 0.05    1397959
+     2        0.0005               0.1 0.05    1397959
+     3        0.0006               0.1 0.06    1397959
+     4        0.0008               0.4 0.07    1397959
+     5        0.0016               0.7 0.10    1397960
+     6        0.0035               1.2 0.14    1397959
+     7        0.0062               1.8 0.19    1397959
+     8        0.0153               4.4 0.30    1397959
+     9        0.0532              19.0 0.55    1397959
+    10        0.3236              47.7 1.17    1397960
+everyone: control rate 4.08%, effect 7.7 ± 0.3 per 1,000 | plain 10.3
+top half by baseline (8.1% act anyway) 15.2 ± 0.6 | bottom half (0.1%) 0.3 ± 0.1 | top minus bottom +14.9 ± 0.6 [as reported]
+   share of all extra actions that come from the top half: 98%
+top half by baseline (7.6% act anyway) 19.7 ± 0.6 | bottom half (0.1%) 0.3 ± 0.1 | top minus bottom +19.4 ± 0.6 [plain]
+   share of all extra actions that come from the top half: 99%
+one shared shift of the odds: x1.275; misfit chi-square 160.6 on 9 degrees of freedom
+   effect it implies per group: [0.1, 0.1, 0.2, 0.2, 0.5, 0.9, 1.7, 4.1, 13.7, 55.3]
+flat effect: misfit chi-square 3146.9 on 9 degrees of freedom
