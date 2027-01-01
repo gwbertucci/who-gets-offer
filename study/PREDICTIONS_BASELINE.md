@@ -1,6 +1,6 @@
 # Why did the rule not travel? A test, with predictions written first
 
-Written 29 December 2026, before the effect was cut by baseline likelihood in any dataset and before any Criteo outcome was loaded. Checksum in study/PREDICTIONS.sha256. Wording tidied for publication on 1 January 2027; no prediction has changed.
+Written 29 December 2026, before the effect was cut by baseline likelihood in any dataset and before any Criteo outcome was loaded. Checksum in study/PREDICTIONS.sha256. Wording tidied for publication on 1 January 2027, and Lenta's contact corrected from "SMS" to "message", because its data does not say which kind was sent; no prediction has changed.
 
 ## The claim to test
 
@@ -14,7 +14,7 @@ For each dataset, a model fitted on control customers only predicts how likely e
 | --- | --- | --- |
 | X5 | purchase | SMS |
 | Hillstrom | visit | either email |
-| Lenta | visit | SMS, control reweighted as locked on 9 December |
+| Lenta | visit | message, control reweighted as locked on 9 December |
 | Criteo | visit | assigned to the advertising group |
 
 ## Predictions

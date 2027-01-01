@@ -29,7 +29,7 @@ print(f"Lenta, mode {mode}: {len(d):,} clients, {T.sum():,} test / {C.sum():,} c
 WEIGHTS = {"reweighted on all pre-campaign columns (primary)": P["all_pre"] / (1 - P["all_pre"]), "plain": None, "reweighted on history only": P["history"] / (1 - P["history"])}
 PRIMARY = "reweighted on all pre-campaign columns (primary)"
 if mode == "score":
-    OUT = {"visitors per 1,000 SMS": d.response_att.to_numpy().astype(float)}
+    OUT = {"visitors per 1,000 messages": d.response_att.to_numpy().astype(float)}
 else:
     OUT = {"placebo: active in the last month, per 1,000": (d.food_share_1m > 0).to_numpy().astype(float), "placebo: women, per 1,000": (d.gender == "Ж").to_numpy().astype(float)}
 keepA, keepB = R.rule_a(d).to_numpy(), R.rule_b(d).to_numpy()

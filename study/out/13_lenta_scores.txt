@@ -2,7 +2,7 @@ lock verified: rules, criteria, weights and this script are unchanged since the 
 
 Lenta, mode score: 687,029 clients, 515,892 test / 171,137 control | mean predicted share test: test arm 0.7510, control arm 0.7505
 
-################ visitors per 1,000 SMS
+################ visitors per 1,000 messages
 everyone, reweighted on all pre-campaign columns (primary)   control rate 10.45% | effect    5.7 ±  1.7
 everyone, plain                                              control rate 10.26% | effect    7.5 ±  1.7
 everyone, reweighted on history only                         control rate 10.43% | effect    5.9 ±  1.7
